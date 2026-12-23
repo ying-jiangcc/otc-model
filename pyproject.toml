@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "outdoor-thermal-comfort-model"
+version = "0.1.0"
+description = "Physiology-based outdoor local and whole-body thermal sensation prediction"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Ying Jiang" }]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/outdoor_thermal_comfort"]
